@@ -138,10 +138,10 @@ humorous wink if it fits, while still looking serious, as a legal podcast should
 
 ## Producing an episode
 
-0. **Ask first.** The owner's standing rule (2.11.2026): ask him before producing each new episode,
-   and produce only after he says yes. In the question, include his Claude usage for the week if it
-   can be read (claude.ai/settings/usage through a browser on his computer, one attempt); otherwise
-   give him that link. Episodes stay unpublished (`"publish": false`) until he says otherwise.
+0. **No asking; daily run** (owner, 11.12.2026, replacing the 2.11 ask-first rule). A scheduled task
+   produces one episode every day, Shabbat included, at about 16:00 Israel time, without asking him.
+   Episodes stay unpublished (`"publish": false`) until he says otherwise. When he asks for
+   episodes in a chat, produce them without a confirmation question.
 1. **Source.** Nevo's newsletters in the connected Gmail (eladmoshmb@gmail.com). They come from
    `no-reply@nevopublishing.co.il`, not nevo.co.il: search `from:nevopublishing.co.il newer_than:3d`.
    Use every case-law issue (subject `Padi-Mail - NNN/26 - Psika`) and class-action issue
@@ -263,7 +263,15 @@ humorous wink if it fits, while still looking serious, as a legal podcast should
    Never commit MP3 files.
 9. **Deliver**: email eladmoshe1992@gmail.com (subject `רגע של משפט | <date> | <title>`) with the
    release link, the two decisions with their Nevo links (the appendix), the runners-up (one
-   line each, why they lost), and the script.
+   line each, why they lost), and the script (attached as a file is fine).
+10. **Upload to Drive** (owner, 11.12.2026): every episode goes into the private Google Drive folder
+   "בדיקת פודקסט" of eladmoshmb@gmail.com (folder id `18FfdPekoU9wNsrapwbN8HgBYO__lIeW4`), using the
+   Drive connector whose tools name that account. Create a subfolder named after the episode folder
+   (e.g. `2026-12-13`), upload the MP3 there (`audio/mpeg`, `disableConversionToGoogleType`) and a
+   Google Doc "<date> - כותרת ותיאור" with the Spotify title and description. Never share the folder
+   or anything in it. If an upload fails for lack of storage, trash the oldest date subfolder in
+   "בדיקת פודקסט" and retry once (trash still counts against storage until Drive empties it, so
+   tell the owner he may need to empty the trash).
 
 ## Script rules
 
